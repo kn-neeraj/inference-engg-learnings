@@ -10,7 +10,7 @@ This repository is a home for hands-on inference engineering experiments, notes,
 
 | File | Description |
 | --- | --- |
-| `notebooks/` | Add `.ipynb` notebooks or Colab-exported files here and document each one in this table. |
+| `notebooks/Gemma4_12_inference.ipynb` | Runs Google Gemma 4 12B in 4-bit quantization on a Google Colab T4 GPU to study inference behavior, including TTFT, tokens per second, and how the inference pipeline works. |
 
 ## How to use this repo
 
